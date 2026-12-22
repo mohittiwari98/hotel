@@ -1,16 +1,5 @@
 # 🏨 Autonomous Hotel Operations Management System
 
-<p align="center">   <img src="[https://img.shields.io/badge/Language-Python-blue?logo=python&logoColor=white](https://img.shields.io/badge/Language-Python-blue logo=python\&logoColor=white)" />   
-  <img src="[https://img.shields.io/badge/Dependencies-Standard%20Library%20Only-success](https://img.shields.io/badge/Dependencies-Standard%20Library%20Only-success)" />
-  <img src="[https://img.shields.io/badge/Algorithm-Hungarian%20Algorithm-orange](https://img.shields.io/badge/Algorithm-Hungarian%20Algorithm-orange)" />   
-  <img src="[https://img.shields.io/badge/AI-Optional-purple](https://img.shields.io/badge/AI-Optional-purple)" />   
-  <img src="[https://img.shields.io/badge/Integration-Hotel%20API-informational](https://img.shields.io/badge/Integration-Hotel%20API-informational)" />   
-  <img src="[https://img.shields.io/badge/Automation-AI--Assisted-brightgreen](https://img.shields.io/badge/Automation-AI--Assisted-brightgreen)" />   
-  <img src="[https://img.shields.io/badge/Status-Prototype-yellow](https://img.shields.io/badge/Status-Prototype-yellow)" /> </p>
-
-\<p align="center">   \*\*An AI-assisted autonomous hotel operations system that automates room allocation, housekeeping, guest communication, maintenance coordination, and operational monitoring for a 20-room hotel.\*\* \</p>
-
----
 
 ## 📌 Project Overview
 
